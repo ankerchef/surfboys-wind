@@ -5,9 +5,9 @@
 
 ## Næste 5 dage
 - søn: **Amager Sylten** 91% · 9 m/s SSØ · kl. 8–16
-- man: ingen kite (bedst Lynæs 14%)
+- man: ingen kite (bedst Lynæs 7%)
 - tir: ingen kite (bedst Lynæs 22%)
 - ons: ingen kite (bedst Lynæs 38%)
-- tor: **Lynæs** 65% · 7 m/s VNV · kl. 12–15
+- tor: **Lynæs** 65% · 7 m/s VNV · kl. 13–15
 
 _Træfsikkerhed 30 dage: 94% (203 spot-dage)._
