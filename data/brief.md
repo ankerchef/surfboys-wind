@@ -7,7 +7,7 @@
 - søn: **Amager Sylten** 91% · 9 m/s SSØ · kl. 8–16
 - man: ingen kite (bedst Lynæs 14%)
 - tir: ingen kite (bedst Lynæs 22%)
-- ons: ingen kite (bedst Lynæs 42%)
-- tor: **Lynæs** 57% · 8 m/s NV · kl. 8–14
+- ons: ingen kite (bedst Lynæs 38%)
+- tor: **Lynæs** 65% · 7 m/s VNV · kl. 8–12
 
 _Træfsikkerhed 30 dage: 94% (203 spot-dage)._
