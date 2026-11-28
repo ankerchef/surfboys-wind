@@ -1,13 +1,13 @@
 # Surfboys vind · lør 28/11
 
 ## I dag
-- **Amager Sylten** MÅSKE · 48% · kl. 13–16 · 7 m/s (stød 12) fra SØ · sikkerhed høj
+- **Amager Sylten** MÅSKE · 49% · kl. 13–16 · 7 m/s (stød 12) fra SØ · sikkerhed høj
 
 ## Næste 5 dage
-- søn: **Amager Sylten** 90% · 9 m/s SSØ · kl. 8–16
-- man: ingen kite (bedst Lynæs 7%)
+- søn: **Amager Sylten** 91% · 9 m/s SSØ · kl. 8–16
+- man: ingen kite (bedst Lynæs 14%)
 - tir: ingen kite (bedst Lynæs 22%)
-- ons: ingen kite (bedst Lynæs 38%)
-- tor: **Lynæs** 52% · 7 m/s NV · kl. 9–10
+- ons: ingen kite (bedst Lynæs 42%)
+- tor: **Lynæs** 57% · 8 m/s NV · kl. 8–14
 
 _Træfsikkerhed 30 dage: 94% (203 spot-dage)._
