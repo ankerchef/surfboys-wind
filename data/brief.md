@@ -4,10 +4,10 @@
 - **Amager Sylten** MÅSKE · 47% · kl. 13–16 · 7 m/s (stød 12) fra SØ · sikkerhed høj
 
 ## Næste 5 dage
-- søn: **Amager Sylten** 79% · 9 m/s SSØ · kl. 8–16
+- søn: **Amager Sylten** 90% · 9 m/s SSØ · kl. 8–16
 - man: ingen kite (bedst Lynæs 1%)
 - tir: ingen kite (bedst Lynæs 29%)
-- ons: ingen kite (bedst Lynæs 54%)
-- tor: **Lynæs** 57% · 8 m/s VNV · kl. 8–15
+- ons: ingen kite (bedst Lynæs 38%)
+- tor: **Lynæs** 49% · 7 m/s NV · kl. 11–12
 
 _Træfsikkerhed 30 dage: 94% (203 spot-dage)._
