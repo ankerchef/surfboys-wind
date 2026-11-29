@@ -7,7 +7,7 @@
 - man: ingen kite (bedst Lynæs 17%)
 - tir: ingen kite (bedst Lynæs 14%)
 - ons: ingen kite (bedst Lynæs 31%)
-- tor: ingen kite (bedst Lynæs 44%)
-- fre: ingen kite (bedst Lynæs 13%)
+- tor: **Lynæs** 44% · 7 m/s NV · kl. 8–11
+- fre: ingen kite (bedst Lynæs 14%)
 
 _Træfsikkerhed 30 dage: 93% (213 spot-dage)._
