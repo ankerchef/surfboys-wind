@@ -5,8 +5,8 @@
 
 ## Næste 5 dage
 - man: ingen kite (bedst Lynæs 0%)
-- tir: **Lynæs** 31% · 7 m/s SSV · kl. 11–14
-- ons: **Lynæs** 59% · 8 m/s SSV · kl. 8–9
+- tir: **Lynæs** 39% · 7 m/s SSV · kl. 11–14
+- ons: **Lynæs** 59% · 8 m/s SSV · kl. 8–11
 - tor: ingen kite (bedst Lynæs 37%)
 - fre: ingen kite (bedst Lynæs 12%)
 
