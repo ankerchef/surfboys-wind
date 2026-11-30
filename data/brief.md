@@ -4,7 +4,7 @@
 - Ingen kite i dag. Max ~5 m/s ved Lynæs.
 
 ## Næste 5 dage
-- tir: **Lynæs** 42% · 8 m/s SSV · kl. 10–13
+- tir: **Lynæs** 42% · 8 m/s SSV · kl. 11–14
 - ons: **Lynæs** 59% · 8 m/s SSV · kl. 8–16
 - tor: ingen kite (bedst Lynæs 22%)
 - fre: ingen kite (bedst Lynæs 1%)
