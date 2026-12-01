@@ -4,7 +4,7 @@
 - **Lynæs** MÅSKE · 41% · kl. 11–14 · 8 m/s (stød 12) fra SSV · sikkerhed høj
 
 ## Næste 5 dage
-- ons: **Lynæs** 58% · 8 m/s SSV · kl. 8–16
+- ons: **Lynæs** 58% · 8 m/s SSV · kl. 9–16
 - tor: ingen kite (bedst Lynæs 17%)
 - fre: ingen kite (bedst Lynæs 0%)
 - lør: ingen kite (bedst Gudmindrup 1%)
