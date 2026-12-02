@@ -8,6 +8,6 @@
 - fre: ingen kite (bedst Lynæs 7%)
 - lør: ingen kite (bedst Lynæs 0%)
 - søn: ingen kite (bedst Lynæs 1%)
-- man: ingen kite (bedst Lynæs 6%)
+- man: ingen kite (bedst Lynæs 9%)
 
 _Træfsikkerhed 30 dage: 91% (243 spot-dage)._
