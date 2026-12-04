@@ -5,9 +5,9 @@
 
 ## Næste 5 dage
 - lør: ingen kite (bedst Lynæs 0%)
-- søn: ingen kite (bedst Lynæs 7%)
-- man: ingen kite (bedst Lynæs 19%)
-- tir: ingen kite (bedst Lynæs 23%)
-- ons: ingen kite (bedst Lynæs 5%)
+- søn: ingen kite (bedst Lynæs 0%)
+- man: ingen kite (bedst Lynæs 25%)
+- tir: ingen kite (bedst Lynæs 21%)
+- ons: ingen kite (bedst Gudmindrup 4%)
 
 _Træfsikkerhed 30 dage: 90% (263 spot-dage)._
