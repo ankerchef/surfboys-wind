@@ -7,7 +7,7 @@
 - søn: ingen kite (bedst Gudmindrup 8%)
 - man: ingen kite (bedst Gudmindrup 29%)
 - tir: ingen kite (bedst Lynæs 1%)
-- ons: ingen kite (bedst Lynæs 21%)
-- tor: **Lynæs** 42% · 7 m/s VNV · kl. 9–12
+- ons: ingen kite (bedst Lynæs 16%)
+- tor: **Lynæs** 46% · 7 m/s VNV · kl. 11–13
 
 _Træfsikkerhed 30 dage: 91% (273 spot-dage)._
