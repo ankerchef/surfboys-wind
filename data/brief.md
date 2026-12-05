@@ -8,6 +8,6 @@
 - man: ingen kite (bedst Lynæs 18%)
 - tir: ingen kite (bedst Hornbæk 6%)
 - ons: ingen kite (bedst Lynæs 4%)
-- tor: ingen kite (bedst Hornbæk 13%)
+- tor: ingen kite (bedst Hornbæk 16%)
 
 _Træfsikkerhed 30 dage: 91% (273 spot-dage)._
