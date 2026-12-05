@@ -8,6 +8,6 @@
 - man: ingen kite (bedst Gudmindrup 29%)
 - tir: ingen kite (bedst Lynæs 1%)
 - ons: ingen kite (bedst Lynæs 16%)
-- tor: ingen kite (bedst Gudmindrup 51%)
+- tor: ingen kite (bedst Gudmindrup 50%)
 
 _Træfsikkerhed 30 dage: 91% (273 spot-dage)._
