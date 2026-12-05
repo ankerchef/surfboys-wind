@@ -4,9 +4,9 @@
 - Ingen kite i dag. Max ~4 m/s ved Lynæs.
 
 ## Næste 5 dage
-- søn: ingen kite (bedst Gudmindrup 23%)
+- søn: ingen kite (bedst Gudmindrup 8%)
 - man: ingen kite (bedst Gudmindrup 21%)
-- tir: ingen kite (bedst Kabelstrand 6%)
+- tir: ingen kite (bedst Kabelstrand 1%)
 - ons: ingen kite (bedst Lynæs 2%)
 - tor: ingen kite (bedst Kabelstrand 21%)
 
