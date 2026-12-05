@@ -6,8 +6,8 @@
 ## Næste 5 dage
 - søn: ingen kite (bedst Gudmindrup 23%)
 - man: ingen kite (bedst Gudmindrup 21%)
-- tir: ingen kite (bedst Gudmindrup 7%)
-- ons: ingen kite (bedst Lynæs 4%)
-- tor: ingen kite (bedst Kabelstrand 20%)
+- tir: ingen kite (bedst Kabelstrand 6%)
+- ons: ingen kite (bedst Lynæs 2%)
+- tor: ingen kite (bedst Kabelstrand 21%)
 
 _Træfsikkerhed 30 dage: 91% (273 spot-dage)._
