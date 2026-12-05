@@ -4,10 +4,10 @@
 - Ingen kite i dag. Max ~4 m/s ved Lynæs.
 
 ## Næste 5 dage
-- søn: ingen kite (bedst Gudmindrup 23%)
-- man: ingen kite (bedst Lynæs 19%)
-- tir: ingen kite (bedst Lynæs 4%)
-- ons: ingen kite (bedst Lynæs 2%)
-- tor: ingen kite (bedst Lynæs 22%)
+- søn: ingen kite (bedst Gudmindrup 8%)
+- man: ingen kite (bedst Lynæs 18%)
+- tir: ingen kite (bedst Hornbæk 6%)
+- ons: ingen kite (bedst Lynæs 4%)
+- tor: ingen kite (bedst Hornbæk 13%)
 
 _Træfsikkerhed 30 dage: 91% (273 spot-dage)._
