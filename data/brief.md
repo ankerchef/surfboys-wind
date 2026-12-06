@@ -7,7 +7,7 @@
 - man: ingen kite (bedst Gudmindrup 35%)
 - tir: ingen kite (bedst Gudmindrup 20%)
 - ons: ingen kite (bedst Lynæs 1%)
-- tor: **Gudmindrup** 68% · 8 m/s VNV · kl. 9–16
-- fre: **Kabelstrand** 47% · 7 m/s NNØ · kl. 9–12
+- tor: **Gudmindrup** 68% · 7 m/s VNV · kl. 12–14
+- fre: **Kabelstrand** 47% · 8 m/s N · kl. 9–14
 
 _Træfsikkerhed 30 dage: 91% (283 spot-dage)._
