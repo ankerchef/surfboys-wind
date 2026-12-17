@@ -4,7 +4,7 @@
 - Ingen kite i dag. Max ~6 m/s ved Lynæs.
 
 ## Næste 5 dage
-- fre: ingen kite (bedst Amager Sylten 38%)
+- fre: ingen kite (bedst Amager Sylten 29%)
 - lør: ingen kite (bedst Lynæs 0%)
 - søn: ingen kite (bedst Lynæs 0%)
 - man: ingen kite (bedst Lynæs 0%)
