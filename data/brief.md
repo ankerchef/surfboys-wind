@@ -1,13 +1,13 @@
-# Surfboys vind · ons 16/12
+# Surfboys vind · tor 17/12
 
 ## I dag
-- **Lynæs** MÅSKE · 59% · kl. 9–16 · 8 m/s (stød 13) fra SV · sikkerhed mellem
+- Ingen kite i dag. Max ~6 m/s ved Lynæs.
 
 ## Næste 5 dage
-- tor: ingen kite (bedst Lynæs 17%)
-- fre: ingen kite (bedst Amager Sylten 23%)
+- fre: ingen kite (bedst Amager Sylten 31%)
 - lør: ingen kite (bedst Lynæs 0%)
 - søn: ingen kite (bedst Lynæs 0%)
-- man: ingen kite (bedst Lynæs 4%)
+- man: ingen kite (bedst Lynæs 3%)
+- tir: ingen kite (bedst Amager Sylten 1%)
 
-_Træfsikkerhed 30 dage: 88% (283 spot-dage)._
+_Træfsikkerhed 30 dage: 87% (278 spot-dage)._
