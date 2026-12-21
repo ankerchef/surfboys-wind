@@ -1,13 +1,13 @@
-# Surfboys vind · søn 20/12
+# Surfboys vind · man 21/12
 
 ## I dag
-- Ingen kite i dag. Max ~4 m/s ved Lynæs.
+- Ingen kite i dag. Max ~3 m/s ved Lynæs.
 
 ## Næste 5 dage
-- man: ingen kite (bedst Lynæs 0%)
 - tir: ingen kite (bedst Lynæs 0%)
-- ons: ingen kite (bedst Lynæs 6%)
+- ons: ingen kite (bedst Lynæs 7%)
 - tor: ingen kite (bedst Lynæs 14%)
-- fre: ingen kite (bedst Lynæs 29%)
+- fre: ingen kite (bedst Lynæs 36%)
+- lør: **Lynæs** 72% · 9 m/s SV · kl. 9–16
 
-_Træfsikkerhed 30 dage: 87% (280 spot-dage)._
+_Træfsikkerhed 30 dage: 87% (282 spot-dage)._
