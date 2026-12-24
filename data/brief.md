@@ -1,13 +1,13 @@
-# Surfboys vind · tor 24/12
+# Surfboys vind · fre 25/12
 
 ## I dag
-- **Gudmindrup** MÅSKE · 33% · kl. 9–11 · 8 m/s (stød 13) fra NV · sikkerhed høj
+- Ingen kite i dag. Max ~6 m/s ved Amager Sylten.
 
 ## Næste 5 dage
-- fre: ingen kite (bedst Amager Sylten 12%)
-- lør: ingen kite (bedst Lynæs 49%)
-- søn: **Lynæs** 39% · 8 m/s VSV · kl. 15–16
-- man: **Gudmindrup** 86% · 9 m/s V · kl. 13–16
-- tir: **Lynæs** 80% · 8 m/s VSV · kl. 9–16
+- lør: **Lynæs** 46% · 7 m/s SSV · kl. 12–15
+- søn: **Lynæs** 32% · 8 m/s V · kl. 15–16
+- man: **Lynæs** 81% · 10 m/s VSV · kl. 9–16
+- tir: **Lynæs** 71% · 8 m/s VSV · kl. 9–16
+- ons: **Lynæs** 67% · 9 m/s SSV · kl. 9–16
 
-_Træfsikkerhed 30 dage: 89% (288 spot-dage)._
+_Træfsikkerhed 30 dage: 88% (290 spot-dage)._
