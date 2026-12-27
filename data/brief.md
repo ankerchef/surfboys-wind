@@ -1,13 +1,14 @@
-# Surfboys vind · lør 26/12
+# Surfboys vind · søn 27/12
 
 ## I dag
-- Ingen kite i dag. Max ~7 m/s ved Lynæs.
+- **Lynæs** GO · 60% · kl. 9–16 · 9 m/s (stød 14) fra VSV · sikkerhed mellem
+- **Gudmindrup** MÅSKE · 59% · kl. 9–12 · 10 m/s (stød 15) fra VSV · sikkerhed mellem
 
 ## Næste 5 dage
-- søn: **Lynæs** 75% · 9 m/s VSV · kl. 9–16
 - man: **Gudmindrup** 98% · 10 m/s V · kl. 9–16
-- tir: **Lynæs** 80% · 9 m/s VSV · kl. 9–16
-- ons: ingen kite (bedst Lynæs 42%)
-- tor: ingen kite (bedst Lynæs 39%)
+- tir: **Lynæs** 81% · 8 m/s VSV · kl. 9–16
+- ons: ingen kite (bedst Lynæs 45%)
+- tor: ingen kite (bedst Lynæs 40%)
+- fre: ingen kite (bedst Lynæs 32%)
 
 _Træfsikkerhed 30 dage: 87% (290 spot-dage)._
