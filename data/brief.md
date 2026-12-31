@@ -4,10 +4,10 @@
 - Ingen kite i dag. Max ~6 m/s ved Lynæs.
 
 ## Næste 5 dage
-- fre: **Lynæs** 43% · 7 m/s SV · kl. 11–14
-- lør: ingen kite (bedst Gudmindrup 3%)
-- søn: ingen kite (bedst Lynæs 1%)
-- man: ingen kite (bedst Lynæs 2%)
-- tir: ingen kite (bedst Amager Sylten 9%)
+- fre: **Lynæs** 40% · 7 m/s SSV · kl. 15–16
+- lør: ingen kite (bedst Hornbæk 7%)
+- søn: ingen kite (bedst Kabelstrand 1%)
+- man: ingen kite (bedst Lynæs 4%)
+- tir: ingen kite (bedst Amager Sylten 12%)
 
 _Træfsikkerhed 30 dage: 85% (290 spot-dage)._
